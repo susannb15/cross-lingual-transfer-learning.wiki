@@ -22,11 +22,12 @@ Most common words in Tiger: [(',', 43659), ('.', 41057), ('der', 26771), ('die',
 | DE-train wte + lm head | 40 | 10,971 |
 | ES-train wte + lm head | 94 | 32,649 |
 
-![checkpoints_testsents](https://user-images.githubusercontent.com/52704299/210586066-bceb452d-d30e-496d-9cb9-9d229853d1c0.png)
+
+![checkpoints_testsents](https://user-images.githubusercontent.com/52704299/213437687-b3123114-01b7-4ff8-9c06-c639fd353358.png)
 
 Performance of individual checkpoints on 100 labeled test sentences. 
 
-![checkpoints_ppl](https://user-images.githubusercontent.com/52704299/210586070-d574c724-c121-4ce7-80e6-0d3d95b2e6f5.png)
+![checkpoints_ppl](https://user-images.githubusercontent.com/52704299/213437714-1f69e3e7-c51c-4644-8322-cc90644e9d76.png)
 
 Perplexity of individual checkpoints on each test set (wikipedia, tiger and 10kGNAD/German News corpus). 
 
